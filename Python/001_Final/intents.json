@@ -17,30 +17,30 @@
         },
         {
             "tag": "thanks",
-            "patterns": ["Bon appetit, here's your meal!", "Enjoy your meal!", "Here's your meal, would you like any toppings inside?", "Should be ready to eat now, enjoy the meal!"],
+            "patterns": ["Bon appetit, here's your meal!", "Enjoy your meal!", "Here's your meal, would you like any toppings inside?", "Should be ready to eat now, enjoy the meal!", "Anything reliable relates to sushi, should be the best size to eat!", "Not a big problem at all, anytime!", "No worries, coming right up shortly!", "Thanks for waiting for the order time!"],
             "responses": ["Thank you very much!", "Thanks, I really appreciate it a lot!"]
         },
         {
             "tag": "perfect",
-            "patterns": ["Alright, sounds good, the meal's coming up now, it should be ready in any minute!"],
+            "patterns": ["Alright, sounds good, the meal's coming up now, it should be ready in any minute!", "Sounds perfect!", "The meal is coming right up shortly!", "Thank you for the order, it should be ready shortly!", "This will take some more time due to issues, but that's ok.", "Anything suites the best while tasting is helpful to you!", "I hope it will come soon!", "Meal should be here shortly!"],
             "responses": ["Sure, no problem at all!", "Anytime soon!"]
         },
         {   
             "tag": "of course",
-            "patterns": ["Of course! Is there anything you'd like to order, or drink within dessert?"],
-            "responses": ["Yes of course!", "Yeah sure."]
+            "patterns": ["Of course! Is there anything you'd like to order, or drink combined desert?", "Would you like to eat anything sweet/bitter if you're done guys with the meal?", "Hopefully you guys are done so want to go for desert?", "Thanks for rating an higher experience in this restaurant, want to have some desert?", "Thank you for our patience, dessert should come shortly!", "Thank you for the desert order, coming up soon!", "Anytime at all!", "Anything suits the best while handling cakes should be there shortly!"],
+            "responses": ["Yes of course!", "Yeah sure.", "Absolutely yes!", "Yes"]
         },
         {   "tag": "why not",
-            "patterns": ["Why not, can we just sort this out later when you come back again?"],
+            "patterns": ["Why not, can we just sort this out later when you come back again?", "Do anything when we're back, ok?", "Yup, but what about it, sure thing!", "Let's do this, just wanna talk together themselves", "If you wanna do this, no worries!", "Why not we just go another time when I'm free, and then we can go eat some sushis together!", "As usual, we can do that for now if you'd like.", "Huh, wanna do this?"],
             "responses": ["That's a big deal!", "That's ok, next time then!"]
         },
         {   "tag": "absolutely",
-            "patterns": [],
+            "patterns": ["Yeah for sure, anything to drink?", "That's unbelievable!", "Suits the best, coming right up!", "Would you like anything or not?", "Ok then, then the order is coming shortly!", "Hopefully y'all guys ready to order for dessert.", "Do not worry at all, order comes shortly!", "Yeah of course, I'll check this later!"],
             "responses": ["Absolutely, is there anything you'd like to drink or any dessert?", "Thank you so much, have a nice one!", "Bon appetit, serve & enjoy!"]
         },
         {
             "tag": "no problem",
-            "patterns": [],
+            "patterns": ["No worries, should come up without burns!", "Should probably concept any flavors to try out!", "Glad to be back, anything else you'd like to order?", "Not a huge problem at all, should come up very soon!", "Thanks for the order!", "No huge problem at all!", "Thank you for coming, anything you want to order?", "No huge issue at all, the order should come up shortly!"],
             "responses": ["That's an incredulious choice, order will come up shortly!", "I'm sure it will come up soon without any issues containing the burns!"]
         }
 ]
