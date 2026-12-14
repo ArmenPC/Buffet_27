@@ -42,6 +42,21 @@
             "tag": "no problem",
             "patterns": ["No worries, should come up without burns!", "Should probably concept any flavors to try out!", "Glad to be back, anything else you'd like to order?", "Not a huge problem at all, should come up very soon!", "Thanks for the order!", "No huge problem at all!", "Thank you for coming, anything you want to order?", "No huge issue at all, the order should come up shortly!"],
             "responses": ["That's an incredulious choice, order will come up shortly!", "I'm sure it will come up soon without any issues containing the burns!"]
+        },
+        {   
+            "tag": "Yeah for sure",
+            "patterns": ["Anything you'd like!", "Ideally the best idea to help getting anything before eating!", "Thanks for asking, but very likely to", "As of it, this is way too good!", "Rather than this, why not extra food for?", "Not because of this, I don't really simplify what do they offer in this restaurant...", "Maybe this time, should've knew better to look at the menu up right there.", "Conceptually, no problem but still look up the menu."],
+            "responses": ["How about the menu, huh?", "Yup, totally overconfident when asking positively how you really knew about this, so sure..."]
+        },
+        {   
+            "tag": "Types of flavors",
+            "patterns": ["Can you please check what kind of flavors you guys have for the day?", "Indeed, I'm here to visit this place today, mind if you see the full menu?", "Thanks for being here, mind if you see the menu, please?", "Is it interested, in matter of fact, see some types of flavors?", "Anytime coming, so check any flavors before ordering", "Just making sure to handle this before ordering it", "Thanks for my visit, would you please show me types of flavors please?", "Very optional, but truly thank you, show me please the menu!"],
+            "responses": ["Sure, they have sashimi, nori, tuna, sushi, rolled avocadoes, etc. I really appreciate you coming to this place!", "Well, you've came to the right place so here's the type if it's your favorite!"]
+        },
+        {   
+            "tag": "Method showcase of any type of sushi flavors",
+            "patterns": ["Would you mind showing me the full guide of sushi flavors please?", "Would you be able to show me the full guide please?", "I want to see full guide of any tyupes of flavors, please", "Can you please assist something about types of flavors before making sushi?", "As a matter of fact, thanks for letting me in, could you please show me anything suits best to make a sushi in a perfect way without burns whatsoever?", "That's right, good choice but I am really sure how I make this in the same way", "Indeed, I'm so interested to comprehend what kind of flavors do they really have, because of that if so helpful!", "Anytime sir, but show me the full reference guide before ordering it first!"],
+            "responses": ["Sure, first thing's first, this is a type of sushi flavor that has single cooked rice inside, anything like salmon, tuna, avocado, etc.", "Yup, if you see a menu up there, then I can show this to you right a second."]
         }
-]
+    ]
 }
